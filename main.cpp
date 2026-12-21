@@ -17,8 +17,8 @@ void FirstErrorCheck (const std::vector <std::string> &argvcheck)
         // mission 2: check for missing parameter after the minus sign, example: devcli -- 
         std::cerr << color::RED << "ERROR: " << color::RESET;
         std::cerr << "missing argument after `-` or `--`" << std::endl; 
-        
     }
+    else {return;}
     std::cerr << "If you are having trouble using devcli, type `devcli --help`"  << std::endl;
     exit(1);
 }
@@ -32,7 +32,8 @@ int main(int argc, char*argv[])
     {
         std::cout << "usage: devcli  <verbs> [objects]" << std::endl;
         std::cout << "If you are not yet sure how to use devcli, please refer to our README.md" << std::endl;
-        std::cout << "If you still don`t understand how to use devcli after reading the readme, consider looking into other products or asking an AI." << std::endl;
+        std::cout << "If you still don`t understand how to use devcli after reading the readme"<< std::endl;
+        std::cout << "consider looking into other products or asking an AI." << std::endl;
         return 0;
     }
     return 0;
